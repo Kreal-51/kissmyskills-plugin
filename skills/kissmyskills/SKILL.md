@@ -1,6 +1,6 @@
 ---
 name: kissmyskills
-description: Use the KissMySkills MCP connector (server "kissmyskills") - a library of 2,500+ ready-made AI skills, agents and prompt packs plus the user's AI CRM board. Use whenever the user addresses it by name ("KMS, ...", "KissMySkills, ..."), asks to load a specialist or skill, starts substantial work in a professional domain (SEO, copywriting, marketing, sales, recruiting, finance, legal, design, analytics, support, ops, product), or asks about their board, leads, deals, projects or "where were we".
+description: Use the KissMySkills MCP connector (server "kissmyskills") - a library of 2,700+ ready-made AI skills, agents and prompt packs plus the user's AI CRM board. Use whenever the user addresses it by name ("KMS, ...", "KissMySkills, ..."), asks to load a specialist or skill, starts substantial work in a professional domain (SEO, copywriting, marketing, sales, recruiting, finance, legal, design, analytics, support, ops, product), or asks about their board, leads, deals, projects or "where were we".
 ---
 
 # KissMySkills
@@ -13,7 +13,7 @@ If no `kissmyskills` tools are available, or a call returns 401 / "needs authent
 
 - Claude Code: tell the user to type `/mcp`, pick `kissmyskills`, choose **Authenticate** and sign in in the browser with their email (6-digit code) or Google, then click **Allow**.
 - Cursor: **Cursor Settings > MCP**, click **Connect** next to `kissmyskills` and sign in the same way.
-- Any email starts a 7-day free trial with full access, no card. Plans: https://kissmyskills.com/pages/connector
+- Connecting is free and includes three skills with no card required. Plans: https://kissmyskills.com/pages/connector
 
 Never ask the user for passwords, tokens or codes in chat; sign-in happens in the browser only.
 

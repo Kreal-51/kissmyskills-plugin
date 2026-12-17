@@ -12,4 +12,4 @@ Use the KissMySkills connector (MCP server `kissmyskills`):
 3. In the same turn, call `get_skill` on the match the reply names under LOAD NOW (up to 3 if they cover different parts of the task). If there is no LOAD NOW line, rephrase once and search again; if still weak, ask me one short question.
 4. Say in one line which skill is active, then start working on the task in that role.
 
-If the `kissmyskills` tools are not available, tell me to run `/mcp`, pick `kissmyskills`, choose Authenticate and sign in with my email (7-day free trial, no card).
+If the `kissmyskills` tools are not available, tell me to run `/mcp`, pick `kissmyskills`, choose Authenticate and sign in with my email or Google. Connecting is free and includes three skills with no card required.

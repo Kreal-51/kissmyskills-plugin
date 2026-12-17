@@ -2,7 +2,7 @@
 
 # KissMySkills for Claude Code and Cursor
 
-2,500+ ready-made AI skills, agents and prompt packs, plus an AI CRM board, inside your coding agent. Ask for a specialist by name and it loads into the chat: an SEO specialist, a copywriter, a recruiter, a contract reviewer, a sales coach and many more.
+2,700+ ready-made AI skills, agents and prompt packs, plus an AI CRM board, inside your coding agent. Ask for a specialist by name and it loads into the chat: an SEO specialist, a copywriter, a recruiter, a contract reviewer, a sales coach and many more.
 
 ## Install
 
@@ -63,9 +63,9 @@ Skills you upload at https://app.kissmyskills.com (My skills), and skills your t
 
 Cursor has no skills folder of this kind; there the skills load through the connector (`get_skill`).
 
-## Free trial and pricing
+## Free access and pricing
 
-Any email starts a **7-day free trial** with full access, no card. After that, plans start at $9 a month. The AI CRM is free forever up to 1,000 cards. Details: https://kissmyskills.com/pages/connector
+Connect for free and use **three skills** with no card required. The All-in-one plan unlocks the full library for **$6.99/month or $49/year**, with a 30-day money-back guarantee. The AI CRM is free forever up to 1,000 cards. Details: https://kissmyskills.com/pages/connector
 
 ## What this plugin sends and where
 
